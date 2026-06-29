@@ -579,7 +579,7 @@
       {
         "word": "media",
         "ipa": "/ˈmiːdiə/",
-        "vi": "truyền thông đại chúng",
+        "vi": "truyền thông",
         "emoji": "📺"
       },
       {
@@ -591,13 +591,13 @@
       {
         "word": "previous",
         "ipa": "/ˈpriːviəs/",
-        "vi": "lần trước đó/trước đây",
+        "vi": "lần trước đó",
         "emoji": "⬅️"
       },
       {
         "word": "region",
         "ipa": "/ˈriːdʒən/",
-        "vi": "vùng miền địa phương",
+        "vi": "vùng miền",
         "emoji": "🗺️"
       },
       {
@@ -609,18 +609,18 @@
       {
         "word": "genius",
         "ipa": "/ˈdʒiːniəs/",
-        "vi": "nhà thiên tài sáng dạ",
+        "vi": "nhà thiên tài",
         "emoji": "💡"
       },
       {
         "word": "comedian",
         "ipa": "/kəˈmiːdiən/",
-        "vi": "diễn viên hài vui tính",
+        "vi": "diễn viên hài",
         "emoji": "🤡"
       },
       {
         "word": "devious",
-        "ipa": "/ˈmiːdiət/",
+        "ipa": "/ˈdiːviəs/",
         "vi": "gian xảo xảo quyệt",
         "emoji": "🦊"
       }
@@ -660,7 +660,7 @@
       {
         "word": "huge",
         "ipa": "/hjuːdʒ/",
-        "vi": "khổng lồ khổng to",
+        "vi": "khổng lồ to bự",
         "emoji": "🦖"
       },
       {
@@ -693,7 +693,7 @@
       {
         "word": "bus",
         "ipa": "/bʌs/",
-        "vi": "xe buýt đưa đón học sinh",
+        "vi": "xe buýt đưa đón",
         "emoji": "🚌"
       },
       {
@@ -705,7 +705,7 @@
       {
         "word": "duck",
         "ipa": "/dʌk/",
-        "vi": "con vịt bơi dưới hồ",
+        "vi": "con vịt bơi hồ",
         "emoji": "🦆"
       },
       {
@@ -723,7 +723,7 @@
       {
         "word": "bug",
         "ipa": "/bʌg/",
-        "vi": "con bọ cánh cứng nhỏ",
+        "vi": "con bọ cánh cứng",
         "emoji": "🐞"
       },
       {
@@ -734,8 +734,8 @@
       },
       {
         "word": "nut",
-        "ipa": "/nʌt/",
-        "vi": "quả hạt dẻ bổ dưỡng",
+        "ipa": "/nʊt/",
+        "vi": "quả hạt dẻ",
         "emoji": "🥜"
       }
     ]
@@ -756,13 +756,13 @@
       {
         "word": "butter",
         "ipa": "/ˈbʌtər/",
-        "vi": "bơ béo ăn kèm bánh mì",
+        "vi": "bơ béo ăn bánh",
         "emoji": "🧈"
       },
       {
         "word": "public",
         "ipa": "/ˈpʌblɪk/",
-        "vi": "nơi công cộng/mọi người",
+        "vi": "nơi công cộng",
         "emoji": "🌐"
       },
       {
@@ -774,13 +774,13 @@
       {
         "word": "puppet",
         "ipa": "/ˈpʌpɪt/",
-        "vi": "con rối biểu diễn kịch",
+        "vi": "con rối kịch",
         "emoji": "🧸"
       },
       {
         "word": "sunset",
         "ipa": "/ˈsʌnset/",
-        "vi": "buổi chiều hoàng hôn buông",
+        "vi": "buổi chiều hoàng hôn",
         "emoji": "🌇"
       },
       {
@@ -792,7 +792,7 @@
       {
         "word": "muffin",
         "ipa": "/ˈmʌfɪn/",
-        "vi": "bánh nướng xốp bông",
+        "vi": "bánh nướng xốp",
         "emoji": "🧁"
       }
     ]
@@ -837,7 +837,7 @@
       {
         "word": "juice",
         "ipa": "/dʒuːs/",
-        "vi": "nước ép trái cây ngọt",
+        "vi": "nước ép trái cây",
         "emoji": "🍹"
       },
       {
@@ -849,7 +849,7 @@
       {
         "word": "space",
         "ipa": "/speɪs/",
-        "vi": "vũ trụ bao la rộng",
+        "vi": "vũ trụ bao la",
         "emoji": "🚀"
       }
     ]
@@ -864,7 +864,7 @@
       {
         "word": "city",
         "ipa": "/ˈsɪti/",
-        "vi": "thành phố tấp nập xe",
+        "vi": "thành phố tấp nập",
         "emoji": "🏙️"
       },
       {
@@ -876,7 +876,7 @@
       {
         "word": "cinema",
         "ipa": "/ˈsɪnəmə/",
-        "vi": "rạp chiếu phim to rộng",
+        "vi": "rạp chiếu phim",
         "emoji": "🍿"
       },
       {
@@ -900,13 +900,13 @@
       {
         "word": "recipe",
         "ipa": "/ˈresəpi/",
-        "vi": "công thức nấu ăn hay",
+        "vi": "công thức nấu ăn",
         "emoji": "📖"
       },
       {
         "word": "vaccine",
         "ipa": "/ˈvæksiːn/",
-        "vi": "mũi tiêm bảo vệ sức khỏe",
+        "vi": "mũi tiêm bảo vệ",
         "emoji": "💉"
       }
     ]
@@ -921,7 +921,7 @@
       {
         "word": "fancy",
         "ipa": "/ˈfænsi/",
-        "vi": "kiêu sa/đẹp lạ lùng",
+        "vi": "kiêu sa/đẹp lạ",
         "emoji": "✨"
       },
       {
@@ -939,7 +939,7 @@
       {
         "word": "cycle",
         "ipa": "/ˈsaɪkl/",
-        "vi": "vòng quay/chu kỳ đạp xe",
+        "vi": "vòng quay/chu kỳ",
         "emoji": "🚲"
       },
       {
@@ -963,7 +963,7 @@
       {
         "word": "policy",
         "ipa": "/ˈpɒləsi/",
-        "vi": "quy định chính sách chung",
+        "vi": "quy định chính sách",
         "emoji": "📜"
       }
     ]
@@ -978,7 +978,7 @@
       {
         "word": "cat",
         "ipa": "/kæt/",
-        "vi": "con mèo con kêu meo",
+        "vi": "con mèo con",
         "emoji": "🐱"
       },
       {
@@ -990,13 +990,13 @@
       {
         "word": "cup",
         "ipa": "/kʌp/",
-        "vi": "cái ly tách nhỏ uống trà",
+        "vi": "cái ly tách nhỏ",
         "emoji": "☕"
       },
       {
         "word": "clock",
         "ipa": "/klɒk/",
-        "vi": "đồng hồ treo tường tick tack",
+        "vi": "đồng hồ treo tường",
         "emoji": "⏰"
       },
       {
@@ -1035,7 +1035,7 @@
       {
         "word": "fur",
         "ipa": "/fɜːr/",
-        "vi": "bộ lông mềm mịn của thú",
+        "vi": "bộ lông mềm mịn",
         "emoji": "🦊"
       },
       {
@@ -1053,13 +1053,13 @@
       {
         "word": "turn",
         "ipa": "/tɜːrn/",
-        "vi": "lượt quay/rẽ trái phải",
+        "vi": "lượt quay/rẽ",
         "emoji": "🔄"
       },
       {
         "word": "nurse",
         "ipa": "/nɜːrs/",
-        "vi": "cô y tá cứu chữa bệnh",
+        "vi": "cô y tá cứu chữa",
         "emoji": "👩‍⚕️"
       },
       {
@@ -1098,25 +1098,25 @@
       {
         "word": "verb",
         "ipa": "/vɜːrb/",
-        "vi": "từ chỉ hành động (động từ)",
+        "vi": "từ chỉ hành động",
         "emoji": "🏃"
       },
       {
         "word": "germ",
         "ipa": "/dʒɜːrm/",
-        "vi": "vi khuẩn tí hon gây bệnh",
+        "vi": "vi khuẩn tí hon",
         "emoji": "🦠"
       },
       {
         "word": "nerd",
         "ipa": "/nɜːrd/",
-        "vi": "mọt sách đeo kính mải học",
+        "vi": "mọt sách mải học",
         "emoji": "🤓"
       },
       {
         "word": "fern",
         "ipa": "/fɜːrn/",
-        "vi": "cây dương xỉ lá răng cưa",
+        "vi": "cây dương xỉ",
         "emoji": "🌿"
       },
       {
@@ -1134,7 +1134,7 @@
       {
         "word": "jerk",
         "ipa": "/dʒɜːrk/",
-        "vi": "giật nảy mình bất thình lình",
+        "vi": "giật nảy mình",
         "emoji": "😮"
       }
     ]
@@ -1149,25 +1149,25 @@
       {
         "word": "bird",
         "ipa": "/bɜːrd/",
-        "vi": "con chim nhỏ ca hót líu lo",
+        "vi": "con chim nhỏ hót",
         "emoji": "🐦"
       },
       {
         "word": "girl",
         "ipa": "/gɜːrl/",
-        "vi": "bé gái thắt bím xinh xắn",
+        "vi": "bé gái thắt bím",
         "emoji": "👧"
       },
       {
         "word": "shirt",
         "ipa": "/ʃɜːrt/",
-        "vi": "áo sơ mi cổ cồn thanh lịch",
+        "vi": "áo sơ mi cổ cồn",
         "emoji": "👔"
       },
       {
         "word": "skirt",
         "ipa": "/skɜːrt/",
-        "vi": "chân váy xòe điệu đà",
+        "vi": "chân váy xòe điệu",
         "emoji": "👗"
       },
       {
@@ -1179,7 +1179,7 @@
       {
         "word": "first",
         "ipa": "/fɜːrst/",
-        "vi": "đứng ở vị trí số một đầu tiên",
+        "vi": "vị trí số một",
         "emoji": "🥇"
       },
       {
@@ -1214,49 +1214,49 @@
       {
         "word": "enjoy",
         "ipa": "/ɪnˈdʒɔɪ/",
-        "vi": "thích thú tận hưởng trò vui",
+        "vi": "thích thú tận hưởng",
         "emoji": "🤩"
       },
       {
         "word": "enroll",
         "ipa": "/ɪnˈroʊl/",
-        "vi": "đăng ký lớp học/nhập học",
+        "vi": "đăng ký lớp học",
         "emoji": "📝"
       },
       {
         "word": "ensure",
         "ipa": "/ɪnˈʃʊr/",
-        "vi": "bảo đảm chắc chắn hoàn toàn",
+        "vi": "bảo đảm chắc chắn",
         "emoji": "🔒"
       },
       {
         "word": "engage",
         "ipa": "/ɪnˈgeɪdʒ/",
-        "vi": "tham gia/đính hôn cưới",
+        "vi": "tham gia/đính hôn",
         "emoji": "💍"
       },
       {
         "word": "enlarge",
         "ipa": "/ɪnˈlɑːrdʒ/",
-        "vi": "phóng to bức ảnh ra",
+        "vi": "phóng to bức ảnh",
         "emoji": "🔍"
       },
       {
         "word": "entire",
         "ipa": "/ɪnˈtaɪər/",
-        "vi": "toàn bộ nguyên vẹn cả thảy",
+        "vi": "toàn bộ nguyên vẹn",
         "emoji": "🌎"
       },
       {
         "word": "entrust",
         "ipa": "/ɪnˈtrʌst/",
-        "vi": "giao phó tin cậy bàn giao",
+        "vi": "giao phó tin cậy",
         "emoji": "🤝"
       },
       {
         "word": "enclose",
         "ipa": "/ɪnˈkloʊz/",
-        "vi": "đóng tệp kèm thư dán kín",
+        "vi": "đóng tệp kèm thư",
         "emoji": "📎"
       }
     ]
@@ -1271,31 +1271,31 @@
       {
         "word": "inside",
         "ipa": "/ɪnˈsaɪd/",
-        "vi": "ở bên trong hộp kín",
+        "vi": "ở bên trong hộp",
         "emoji": "📦"
       },
       {
         "word": "invent",
         "ipa": "/ɪnˈvent/",
-        "vi": "phát minh ra máy móc mới",
+        "vi": "phát minh ra máy mới",
         "emoji": "💡"
       },
       {
         "word": "invest",
         "ipa": "/ɪnˈvest/",
-        "vi": "đầu tư tiền bạc sinh lời",
+        "vi": "đầu tư tiền bạc",
         "emoji": "💵"
       },
       {
         "word": "invite",
         "ipa": "/ɪnˈvaɪt/",
-        "vi": "mời bạn đến ăn sinh nhật",
+        "vi": "mời bạn đến ăn",
         "emoji": "💌"
       },
       {
         "word": "indeed",
         "ipa": "/ɪnˈdiːd/",
-        "vi": "thực sự đúng là như thế",
+        "vi": "thực sự đúng thế",
         "emoji": "👌"
       },
       {
@@ -1307,13 +1307,13 @@
       {
         "word": "insane",
         "ipa": "/ɪnˈseɪn/",
-        "vi": "điên rồ kỳ quặc lạ kỳ",
+        "vi": "điên rồ kỳ quặc",
         "emoji": "🤪"
       },
       {
         "word": "incline",
         "ipa": "/ɪnˈklaɪn/",
-        "vi": "con dốc nghiêng nghiêng",
+        "vi": "con dốc nghiêng",
         "emoji": "📈"
       }
     ]
@@ -1328,49 +1328,49 @@
       {
         "word": "encompass",
         "ipa": "/ɪnˈkʌmpəs/",
-        "vi": "bao phủ vây quanh trọn",
+        "vi": "bao phủ vây quanh",
         "emoji": "🌐"
       },
       {
         "word": "encourage",
         "ipa": "/ɪnˈkʌrɪdʒ/",
-        "vi": "khích lệ/động viên cố lên",
+        "vi": "khích lệ/động viên",
         "emoji": "👏"
       },
       {
         "word": "encounter",
         "ipa": "/ɪnˈkaʊntər/",
-        "vi": "chạm trán đụng độ đối đầu",
+        "vi": "chạm trán đụng độ",
         "emoji": "⚔️"
       },
       {
         "word": "enjoyment",
         "ipa": "/ɪnˈdʒɔɪmənt/",
-        "vi": "sự vui vẻ sướng thích cực",
+        "vi": "sự vui vẻ thích thú",
         "emoji": "🎉"
       },
       {
         "word": "enclosure",
         "ipa": "/ɪnˈkloʊʒər/",
-        "vi": "hàng rào quây xung quanh",
+        "vi": "hàng rào quây quanh",
         "emoji": "🚧"
       },
       {
         "word": "environment",
         "ipa": "/ɪnˈvaɪrənmənt/",
-        "vi": "môi trường tự nhiên xanh sạch",
+        "vi": "môi trường tự nhiên",
         "emoji": "🌱"
       },
       {
         "word": "enlighten",
         "ipa": "/ɪnˈlaɪtən/",
-        "vi": "khai sáng giải nghĩa cho hiểu",
+        "vi": "khai sáng giải nghĩa",
         "emoji": "💡"
       },
       {
         "word": "endanger",
         "ipa": "/ɪnˈdeɪndʒər/",
-        "vi": "gây nguy hiểm rủi ro đe dọa",
+        "vi": "gây nguy hiểm đe dọa",
         "emoji": "⚠️"
       }
     ]
@@ -1380,54 +1380,54 @@
     "pattern": "ge",
     "sound": "/dʒ/",
     "rule": "Phụ âm chữ 'g' khi đứng ngay trước nguyên âm chữ 'e' thì phát âm thành âm /dʒ/",
-    "tip": "Phát âm giống âm 'gi' hay 'ch' mạnh trong tiếng Việt nhưng có rung mạnh thanh quản ở họng.",
+    "tip": "Phát âm giống âm 'gi' hay 'ch' mạnh nhưng có rung mạnh thanh quản ở họng.",
     "words": [
       {
         "word": "page",
         "ipa": "/peɪdʒ/",
-        "vi": "trang sách trang giấy tập",
+        "vi": "trang sách trang giấy",
         "emoji": "📄"
       },
       {
         "word": "cage",
         "ipa": "/keɪdʒ/",
-        "vi": "cái lồng nhốt chim nhỏ",
+        "vi": "cái lồng nhốt chim",
         "emoji": "🕸️"
       },
       {
         "word": "orange",
         "ipa": "/ˈɒrɪndʒ/",
-        "vi": "quả cam ngọt mọng nước",
+        "vi": "quả cam ngọt mọng",
         "emoji": "🍊"
       },
       {
         "word": "village",
         "ipa": "/ˈvɪlɪdʒ/",
-        "vi": "ngôi làng nhỏ yên bình yên",
+        "vi": "ngôi làng nhỏ yên bình",
         "emoji": "🏡"
       },
       {
         "word": "large",
         "ipa": "/lɑːrdʒ/",
-        "vi": "to bự khổng lồ to lớn",
+        "vi": "to bự khổng lồ",
         "emoji": "🐘"
       },
       {
         "word": "change",
         "ipa": "/tʃeɪndʒ/",
-        "vi": "thay đổi cái mới đổi thay",
+        "vi": "thay đổi cái mới",
         "emoji": "🔄"
       },
       {
         "word": "huge",
         "ipa": "/hjuːdʒ/",
-        "vi": "to đùng vô cùng khổng lồ",
+        "vi": "to đùng khổng lồ",
         "emoji": "🦖"
       },
       {
         "word": "fridge",
         "ipa": "/frɪdʒ/",
-        "vi": "tủ lạnh chứa đồ ăn mát",
+        "vi": "tủ lạnh chứa đồ ăn",
         "emoji": "❄️"
       }
     ]
@@ -1442,31 +1442,31 @@
       {
         "word": "giant",
         "ipa": "/ˈdʒaɪənt/",
-        "vi": "gã khổng lồ cao cao",
+        "vi": "gã khổng lồ cao",
         "emoji": "👹"
       },
       {
         "word": "ginger",
         "ipa": "/ˈdʒɪndʒər/",
-        "vi": "củ gừng vàng cay nóng ấm",
+        "vi": "củ gừng vàng cay",
         "emoji": "🫚"
       },
       {
         "word": "magic",
         "ipa": "/ˈmædʒɪk/",
-        "vi": "phép ảo thuật kỳ diệu thần kỳ",
+        "vi": "phép ảo thuật kỳ diệu",
         "emoji": "🪄"
       },
       {
         "word": "giraffe",
         "ipa": "/dʒɪˈræf/",
-        "vi": "con hươu cao cổ cao ngất",
+        "vi": "con hươu cao cổ",
         "emoji": "🦒"
       },
       {
         "word": "engine",
         "ipa": "/ˈendʒɪn/",
-        "vi": "động cơ xe chạy vù vù",
+        "vi": "động cơ xe chạy",
         "emoji": "⚙️"
       },
       {
@@ -1478,13 +1478,13 @@
       {
         "word": "origin",
         "ipa": "/ˈɒrɪdʒɪn/",
-        "vi": "nguồn gốc bắt đầu xuất phát",
+        "vi": "nguồn gốc bắt đầu",
         "emoji": "🌱"
       },
       {
         "word": "religion",
         "ipa": "/rɪˈlɪdʒən/",
-        "vi": "tôn giáo đức tin kính Chúa",
+        "vi": "tôn giáo đức tin",
         "emoji": "⛪"
       }
     ]
@@ -1499,25 +1499,25 @@
       {
         "word": "table",
         "ipa": "/ˈteɪbl/",
-        "vi": "cái bàn học bài nhỏ",
-        "emoji": "table"
+        "vi": "cái bàn học bài",
+        "emoji": "🪵"
       },
       {
         "word": "apple",
         "ipa": "/ˈæpl/",
-        "vi": "quả táo chín đỏ mọng ngọt",
+        "vi": "quả táo chín đỏ mọng",
         "emoji": "🍎"
       },
       {
         "word": "candle",
         "ipa": "/ˈkændl/",
-        "vi": "cây nến thắp sáng lung linh",
+        "vi": "cây nến lung linh",
         "emoji": "🕯️"
       },
       {
         "word": "cradle",
         "ipa": "/ˈkreɪdl/",
-        "vi": "cái nôi ru em bé ngủ",
+        "vi": "cái nôi ru em bé",
         "emoji": "👶"
       },
       {
@@ -1529,19 +1529,19 @@
       {
         "word": "angle",
         "ipa": "/ˈæŋgl/",
-        "vi": "góc hình học/góc rẽ góc",
+        "vi": "góc hình học/góc rẽ",
         "emoji": "📐"
       },
       {
         "word": "stable",
         "ipa": "/ˈsteɪbl/",
-        "vi": "vững chắc vững bền/chuồng ngựa",
+        "vi": "vững chắc vững bền",
         "emoji": "🐴"
       },
       {
         "word": "staple",
         "ipa": "/ˈsteɪpl/",
-        "vi": "ghim bấm vở/thực phẩm chính",
+        "vi": "ghim bấm vở",
         "emoji": "📎"
       }
     ]
@@ -1568,7 +1568,7 @@
       {
         "word": "staple",
         "ipa": "/ˈsteɪpl/",
-        "vi": "đồ ghim ghim giấy vở",
+        "vi": "đồ ghim giấy vở",
         "emoji": "📎"
       },
       {
@@ -1580,25 +1580,25 @@
       {
         "word": "cable",
         "ipa": "/ˈkeɪbl/",
-        "vi": "sợi dây cáp internet dây",
+        "vi": "sợi dây cáp internet",
         "emoji": "🔌"
       },
       {
         "word": "fable",
         "ipa": "/ˈfeɪbl/",
-        "vi": "truyện ngụ ngôn đạo lý xưa",
+        "vi": "truyện ngụ ngôn",
         "emoji": "📖"
       },
       {
         "word": "cradle",
         "ipa": "/ˈkreɪdl/",
-        "vi": "chiếc nôi gỗ bé sơ sinh",
+        "vi": "chiếc nôi em bé",
         "emoji": "👶"
       },
       {
         "word": "ladle",
         "ipa": "/ˈleɪdl/",
-        "vi": "chiếc muôi lớn múc canh",
+        "vi": "chiếc muôi múc canh",
         "emoji": "🥄"
       }
     ]
@@ -1613,49 +1613,49 @@
       {
         "word": "apple",
         "ipa": "/ˈæpl/",
-        "vi": "quả táo đỏ ngon giòn ngọt",
+        "vi": "quả táo đỏ ngon giòn",
         "emoji": "🍎"
       },
       {
         "word": "candle",
         "ipa": "/ˈkændl/",
-        "vi": "ngọn nến thơm thắp sáng",
+        "vi": "ngọn nến thắp sáng",
         "emoji": "🕯️"
       },
       {
         "word": "handle",
         "ipa": "/ˈhændl/",
-        "vi": "quai xách túi/tay nắm tay",
+        "vi": "tay nắm quai xách",
         "emoji": "🚪"
       },
       {
         "word": "angle",
         "ipa": "/ˈæŋgl/",
-        "vi": "góc độ/nhìn theo góc góc",
+        "vi": "góc độ/nhìn theo góc",
         "emoji": "📐"
       },
       {
         "word": "saddle",
         "ipa": "/ˈsædl/",
-        "vi": "yên da cưỡi ngựa thong dong",
+        "vi": "yên da cưỡi ngựa",
         "emoji": "🏇"
       },
       {
         "word": "baffle",
         "ipa": "/ˈbæfl/",
-        "vi": "làm cho bối rối ú ớ",
+        "vi": "làm cho bối rối",
         "emoji": "😵"
       },
       {
         "word": "ramble",
         "ipa": "/ˈræmbl/",
-        "vi": "dạo chơi thong thả đồng xanh",
+        "vi": "dạo chơi thong thả",
         "emoji": "🚶"
       },
       {
         "word": "tangle",
         "ipa": "/ˈtæŋgl/",
-        "vi": "búi tóc rối bòng bong rối",
+        "vi": "búi tóc rối bòng bong",
         "emoji": "🧶"
       }
     ]
@@ -1670,49 +1670,49 @@
       {
         "word": "bible",
         "ipa": "/ˈbaɪbl/",
-        "vi": "sách Kinh Thánh thiêng liêng",
+        "vi": "sách Kinh Thánh",
         "emoji": "⛪"
       },
       {
         "word": "cycle",
         "ipa": "/ˈsaɪkl/",
-        "vi": "chu trình vòng tròn lặp lại",
+        "vi": "chu trình vòng tròn",
         "emoji": "🔄"
       },
       {
         "word": "title",
         "ipa": "/ˈtaɪtl/",
-        "vi": "tiêu đề bài viết tên sách",
+        "vi": "tiêu đề bài viết",
         "emoji": "📛"
       },
       {
         "word": "little",
         "ipa": "/ˈlɪtl/",
-        "vi": "bé nhỏ xíu nhỏ tí ti",
+        "vi": "bé nhỏ xíu nhỏ",
         "emoji": "🍼"
       },
       {
         "word": "middle",
         "ipa": "/ˈmɪdl/",
-        "vi": "ở giữa trung tâm vị trí",
+        "vi": "ở giữa trung tâm",
         "emoji": "🎯"
       },
       {
         "word": "riddle",
         "ipa": "/ˈrɪdl/",
-        "vi": "câu đố mẹo thử trí khôn",
+        "vi": "câu đố mẹo trí khôn",
         "emoji": "🧩"
       },
       {
         "word": "single",
         "ipa": "/ˈsɪŋgl/",
-        "vi": "đơn lẻ/chỉ có một chiếc",
+        "vi": "đơn lẻ/chỉ một chiếc",
         "emoji": "👤"
       },
       {
         "word": "simple",
         "ipa": "/ˈsɪmpl/",
-        "vi": "đơn giản dễ làm vô cùng",
+        "vi": "đơn giản dễ làm",
         "emoji": "✅"
       }
     ]
@@ -1727,49 +1727,49 @@
       {
         "word": "bible",
         "ipa": "/ˈbaɪbl/",
-        "vi": "quyển Kinh Thánh thánh",
+        "vi": "sách Kinh Thánh",
         "emoji": "⛪"
       },
       {
         "word": "cycle",
         "ipa": "/ˈsaɪkl/",
-        "vi": "đạp xe dạo chơi công viên",
+        "vi": "đạp xe dạo chơi",
         "emoji": "🚲"
       },
       {
         "word": "title",
         "ipa": "/ˈtaɪtl/",
-        "vi": "tên chương tiêu đề đầu đuôi",
+        "vi": "tiêu đề bài viết",
         "emoji": "📛"
       },
       {
         "word": "rifle",
         "ipa": "/ˈraɪfl/",
-        "vi": "khẩu súng trường săn bắn",
+        "vi": "khẩu súng trường",
         "emoji": "🔫"
       },
       {
         "word": "idle",
         "ipa": "/ˈaɪdl/",
-        "vi": "thảnh thơi nhàn rỗi chẳng làm",
+        "vi": "thảnh thơi nhàn rỗi",
         "emoji": "🦥"
       },
       {
         "word": "sidle",
         "ipa": "/ˈsaɪdl/",
-        "vi": "đi len lén nhẹ nhàng nghiêng",
+        "vi": "đi len lén nhẹ nhàng",
         "emoji": "🚶"
       },
       {
         "word": "stifle",
         "ipa": "/ˈstaɪfl/",
-        "vi": "làm ngột ngạt ngột ngạt ngột",
+        "vi": "làm ngột ngạt",
         "emoji": "🥵"
       },
       {
         "word": "bridle",
         "ipa": "/ˈbraɪdl/",
-        "vi": "dây cương dắt ngựa kéo cương",
+        "vi": "dây cương dắt ngựa",
         "emoji": "🐴"
       }
     ]
@@ -1784,7 +1784,7 @@
       {
         "word": "little",
         "ipa": "/ˈlɪtl/",
-        "vi": "chút ít nhỏ bé xíu",
+        "vi": "chút ít nhỏ bé",
         "emoji": "🍼"
       },
       {
@@ -1796,7 +1796,7 @@
       {
         "word": "riddle",
         "ipa": "/ˈrɪdl/",
-        "vi": "trò chơi đố vui đố",
+        "vi": "trò chơi đố vui",
         "emoji": "🧩"
       },
       {
@@ -1808,25 +1808,25 @@
       {
         "word": "simple",
         "ipa": "/ˈsɪmpl/",
-        "vi": "dễ dàng dễ hiểu không khó",
+        "vi": "dễ dàng dễ hiểu",
         "emoji": "✅"
       },
       {
         "word": "dimple",
         "ipa": "/ˈdɪmpl/",
-        "vi": "lúm đồng tiền sâu cười xinh",
+        "vi": "lúm đồng tiền xinh",
         "emoji": "☺️"
       },
       {
         "word": "wiggle",
         "ipa": "/ˈwɪgl/",
-        "vi": "lắc lư ngoáy ngọ nguậy người",
+        "vi": "lắc lư ngọ nguậy",
         "emoji": "💃"
       },
       {
         "word": "tingle",
         "ipa": "/ˈtɪŋgl/",
-        "vi": "tê râm ran nhè nhẹ tay",
+        "vi": "tê râm ran tay",
         "emoji": "⚡"
       }
     ]
@@ -1841,49 +1841,49 @@
       {
         "word": "bubble",
         "ipa": "/ˈbʌbl/",
-        "vi": "bong bóng xà phòng bay bay",
+        "vi": "bong bóng xà phòng",
         "emoji": "🧼"
       },
       {
         "word": "jungle",
         "ipa": "/ˈdʒʌŋgl/",
-        "vi": "rừng rậm nhiệt đới hoang dã",
+        "vi": "rừng rậm nhiệt đới",
         "emoji": "🌳"
       },
       {
         "word": "purple",
         "ipa": "/ˈpɜːrpl/",
-        "vi": "màu tím sim mộng mơ tím",
+        "vi": "màu tím mộng mơ",
         "emoji": "💜"
       },
       {
         "word": "turtle",
         "ipa": "/ˈtɜːrtl/",
-        "vi": "con rùa bơi biển chậm chạp",
+        "vi": "con rùa bơi chậm",
         "emoji": "🐢"
       },
       {
         "word": "uncle",
         "ipa": "/ˈʌŋkl/",
-        "vi": "chú ruột/bác trai mến yêu",
+        "vi": "chú ruột/bác trai",
         "emoji": "👨"
       },
       {
         "word": "double",
         "ipa": "/ˈdʌbl/",
-        "vi": "gấp đôi số lượng lên đôi",
+        "vi": "gấp đôi số lượng",
         "emoji": "2️⃣"
       },
       {
         "word": "muscle",
         "ipa": "/ˈmʌsl/",
-        "vi": "cơ bắp cuồn cuộn lực lưỡng",
+        "vi": "cơ bắp cuồn cuộn",
         "emoji": "💪"
       },
       {
         "word": "bundle",
         "ipa": "/ˈbʌndl/",
-        "vi": "bó củi/bọc quần áo gói gọn",
+        "vi": "bó củi/bọc quần áo",
         "emoji": "📦"
       }
     ]
@@ -1898,49 +1898,49 @@
       {
         "word": "bugle",
         "ipa": "/ˈbjuːgl/",
-        "vi": "chiếc kèn kèn trumpet đồng vàng",
+        "vi": "chiếc kèn trumpet đồng",
         "emoji": "🎺"
       },
       {
         "word": "scruple",
         "ipa": "/ˈskruːpl/",
-        "vi": "sự đắn đo băn khoăn lương tâm",
+        "vi": "sự đắn đo ngần ngại",
         "emoji": "🤔"
       },
       {
         "word": "tubule",
         "ipa": "/ˈtjuːbjuːl/",
-        "vi": "ống vi thể cực nhỏ nhỏ tí",
+        "vi": "ống vi thể cực nhỏ",
         "emoji": "🧪"
       },
       {
         "word": "duple",
         "ipa": "/ˈdjuːpl/",
-        "vi": "nhịp đôi hai phách đều đều",
+        "vi": "nhịp đôi hai phách",
         "emoji": "🎵"
       },
       {
         "word": "crucial",
         "ipa": "/ˈkruːʃl/",
-        "vi": "quyết định vô cùng cốt yếu",
+        "vi": "vô cùng cốt yếu",
         "emoji": "⚠️"
       },
       {
         "word": "pupil",
         "ipa": "/ˈpjuːpl/",
-        "vi": "bạn học sinh nhỏ đi học",
+        "vi": "bạn học sinh nhỏ",
         "emoji": "🎒"
       },
       {
         "word": "scuba",
         "ipa": "/ˈskuːbə/",
-        "vi": "bình dưỡng khí lặn sâu sâu",
+        "vi": "bình dưỡng khí lặn",
         "emoji": "🤿"
       },
       {
         "word": "ruby",
         "ipa": "/ˈruːbi/",
-        "vi": "viên ngọc hồng ngọc rực đỏ",
+        "vi": "viên ngọc hồng ngọc",
         "emoji": "💎"
       }
     ]
@@ -1955,49 +1955,49 @@
       {
         "word": "baby",
         "ipa": "/ˈbeɪbi/",
-        "vi": "em bé sơ sinh khóc oe",
+        "vi": "em bé sơ sinh",
         "emoji": "👶"
       },
       {
         "word": "lady",
         "ipa": "/ˈleɪdi/",
-        "vi": "quý cô thanh lịch duyên dáng",
+        "vi": "quý cô thanh lịch",
         "emoji": "👩"
       },
       {
         "word": "candy",
         "ipa": "/ˈkændi/",
-        "vi": "viên kẹo ngọt bọc giấy màu",
+        "vi": "viên kẹo ngọt",
         "emoji": "🍬"
       },
       {
         "word": "puppy",
         "ipa": "/ˈpʌpi/",
-        "vi": "chú chó con tinh nghịch quẩy đuôi",
+        "vi": "chó con dễ thương",
         "emoji": "🐶"
       },
       {
         "word": "happy",
         "ipa": "/ˈhæpi/",
-        "vi": "niềm vui vẻ cười híp mắt",
+        "vi": "vui vẻ hạnh phúc",
         "emoji": "😊"
       },
       {
         "word": "funny",
         "ipa": "/ˈfʌni/",
-        "vi": "buồn cười ngộ nghĩnh vui tươi",
-        "emoji": "🤣"
+        "vi": "vui nhộn ngộ nghĩnh",
+        "emoji": "😂"
       },
       {
         "word": "sunny",
         "ipa": "/ˈsʌni/",
-        "vi": "trời rực nắng ấm áp vàng",
+        "vi": "nhiều nắng ấm áp",
         "emoji": "☀️"
       },
       {
         "word": "party",
         "ipa": "/ˈpɑːrti/",
-        "vi": "bữa tiệc sinh nhật vui vẻ",
+        "vi": "bữa tiệc vui nhộn",
         "emoji": "🎉"
       }
     ]
@@ -2006,55 +2006,55 @@
     "id": 37,
     "pattern": "a_y",
     "sound": "/eɪ/",
-    "rule": "Từ hai âm tiết có dạng 'a + 1 phụ âm + y' ở cuối từ, chữ 'a' phát âm thành /eɪ/",
+    "rule": "Trong từ 2 âm tiết có dạng 'a + 1 phụ âm + y' ở cuối, chữ 'a' phát âm thành /eɪ/",
     "tip": "Đọc kéo dài nguyên âm 'a' thành âm /eɪ/ giống như 'ây-y' dài.",
     "words": [
       {
         "word": "baby",
         "ipa": "/ˈbeɪbi/",
-        "vi": "em bé nhỏ xíu khóc oe",
+        "vi": "em bé sơ sinh",
         "emoji": "👶"
       },
       {
         "word": "lady",
         "ipa": "/ˈleɪdi/",
-        "vi": "quý bà sang trọng điệu",
+        "vi": "quý bà sang trọng",
         "emoji": "👩"
       },
       {
         "word": "shaky",
         "ipa": "/ˈʃeɪki/",
-        "vi": "run rẩy lo lắng lắc lư",
+        "vi": "run rẩy lo lắng",
         "emoji": "🫨"
       },
       {
         "word": "hazy",
         "ipa": "/ˈheɪzi/",
-        "vi": "mơ màng đầy sương mù mù",
+        "vi": "mơ màng đầy sương",
         "emoji": "🌫️"
       },
       {
         "word": "wavy",
         "ipa": "/ˈweɪvi/",
-        "vi": "lượn sóng dập dềnh gợn sóng",
+        "vi": "lượn sóng dập dềnh",
         "emoji": "🌊"
       },
       {
         "word": "lazy",
         "ipa": "/ˈleɪzi/",
-        "vi": "lười biếng nằm ườn lười nhác",
+        "vi": "lười biếng nằm ườn",
         "emoji": "🦥"
       },
       {
         "word": "crazy",
         "ipa": "/ˈkreɪzi/",
-        "vi": "ngộ nghĩnh ngớ ngẩn kỳ lạ",
+        "vi": "ngộ nghĩnh ngớ ngẩn",
         "emoji": "🤪"
       },
       {
         "word": "navy",
         "ipa": "/ˈneɪvi/",
-        "vi": "hải quân đi tàu chiến xanh",
+        "vi": "hải quân đi tàu",
         "emoji": "⚓"
       }
     ]
@@ -2069,49 +2069,49 @@
       {
         "word": "candy",
         "ipa": "/ˈkændi/",
-        "vi": "viên kẹo ngọt ngon ngọt",
+        "vi": "viên kẹo ngọt ngon",
         "emoji": "🍬"
       },
       {
         "word": "angry",
         "ipa": "/ˈæŋgri/",
-        "vi": "tức giận bừng bừng đỏ mặt",
+        "vi": "tức giận bừng bừng",
         "emoji": "😡"
       },
       {
         "word": "happy",
         "ipa": "/ˈhæpi/",
-        "vi": "hạnh phúc ngập tràn vui",
+        "vi": "hạnh phúc ngập tràn",
         "emoji": "😊"
       },
       {
         "word": "daddy",
         "ipa": "/ˈdædi/",
-        "vi": "bố yêu thương bé vô cùng",
+        "vi": "bố yêu thương bé",
         "emoji": "👨"
       },
       {
         "word": "nanny",
         "ipa": "/ˈnæni/",
-        "vi": "vú nuôi trông trẻ chu đáo",
+        "vi": "vú nuôi trông trẻ",
         "emoji": "👩‍🍼"
       },
       {
         "word": "pantry",
         "ipa": "/ˈpæntri/",
-        "vi": "tủ đựng thức ăn nhà bếp",
+        "vi": "tủ đựng thức ăn",
         "emoji": "🥫"
       },
       {
         "word": "shabby",
         "ipa": "/ˈʃæbi/",
-        "vi": "sờn rách cũ kỹ lôi thôi",
+        "vi": "sờn rách cũ kỹ",
         "emoji": "🏚️"
       },
       {
         "word": "sassy",
         "ipa": "/ˈsæsi/",
-        "vi": "nghịch ngợm láu lỉnh tinh ranh",
+        "vi": "láu lỉnh tinh ranh",
         "emoji": "😜"
       }
     ]
@@ -2132,43 +2132,43 @@
       {
         "word": "dead",
         "ipa": "/ded/",
-        "vi": "đã mất/héo tàn héo khô",
+        "vi": "đã mất/héo tàn",
         "emoji": "💀"
       },
       {
         "word": "bread",
         "ipa": "/bred/",
-        "vi": "ổ bánh mì giòn vàng ươm",
+        "vi": "ổ bánh mì giòn",
         "emoji": "🍞"
       },
       {
         "word": "deaf",
         "ipa": "/def/",
-        "vi": "bị điếc tai khó nghe thấy",
+        "vi": "bị điếc tai",
         "emoji": "🧏"
       },
       {
         "word": "heavy",
         "ipa": "/ˈhevi/",
-        "vi": "nặng trĩu xách mỏi cả tay",
+        "vi": "nặng trĩu xách mỏi",
         "emoji": "🏋️"
       },
       {
         "word": "ready",
-        "ipa": "/ˈredi/",
-        "vi": "chuẩn bị sẵn sàng xuất phát",
-        "emoji": "🏃"
+        "ipa": "/ˈre&i/",
+        "vi": "sẵn sàng rồi",
+        "emoji": "🚀"
       },
       {
         "word": "health",
         "ipa": "/helθ/",
-        "vi": "sức khỏe dồi dào khỏe mạnh",
+        "vi": "sức khỏe dồi dào",
         "emoji": "💪"
       },
       {
         "word": "weather",
         "ipa": "/ˈweðər/",
-        "vi": "thời tiết nắng mưa thất thường",
+        "vi": "thời tiết nắng mưa",
         "emoji": "🌤️"
       }
     ]
@@ -2183,50 +2183,1190 @@
       {
         "word": "tea",
         "ipa": "/tiː/",
-        "vi": "ly trà xanh thơm ngát mát",
+        "vi": "ly trà xanh thơm ngát",
         "emoji": "🍵"
       },
       {
         "word": "sea",
         "ipa": "/siː/",
-        "vi": "bãi biển xanh cát trắng nắng",
+        "vi": "bãi biển xanh cát trắng",
         "emoji": "🌊"
       },
       {
         "word": "meat",
         "ipa": "/miːt/",
-        "vi": "miếng thịt tươi ngon bổ dưỡng",
+        "vi": "miếng thịt tươi bổ",
         "emoji": "🥩"
       },
       {
         "word": "read",
         "ipa": "/riːd/",
-        "vi": "đọc quyển sách hay lý thú",
+        "vi": "đọc quyển sách hay",
         "emoji": "📖"
       },
       {
         "word": "peach",
         "ipa": "/piːtʃ/",
-        "vi": "quả đào tiên chín hồng ngọt",
+        "vi": "quả đào chín chín hồng",
         "emoji": "🍑"
       },
       {
         "word": "beach",
         "ipa": "/biːtʃ/",
-        "vi": "bãi cát bờ biển dạo chơi",
+        "vi": "bãi cát bờ biển chơi",
         "emoji": "🏖️"
       },
       {
         "word": "clean",
         "ipa": "/kliːn/",
-        "vi": "lau dọn nhà cửa sạch bóng",
+        "vi": "lau dọn nhà cửa sạch",
         "emoji": "🧹"
       },
       {
         "word": "dream",
         "ipa": "/driːm/",
-        "vi": "mơ giấc mơ đẹp đẽ ngủ ngon",
+        "vi": "mơ giấc mơ đẹp",
         "emoji": "💭"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "pattern": "sh",
+    "sound": "/ʃ/",
+    "rule": "Tổ hợp phụ âm 'sh' luôn được phát âm thành âm gió /ʃ/ (âm s nặng)",
+    "tip": "Hãy chu môi dẹt ra và đẩy hơi gió thật mạnh từ kẽ răng ra ngoài.",
+    "words": [
+      {
+        "word": "ship",
+        "ipa": "/ʃɪp/",
+        "vi": "con tàu thủy",
+        "emoji": "🚢"
+      },
+      {
+        "word": "fish",
+        "ipa": "/fɪʃ/",
+        "vi": "con cá bơi",
+        "emoji": "🐟"
+      },
+      {
+        "word": "shop",
+        "ipa": "/ʃɒp/",
+        "vi": "cửa hàng mua sắm",
+        "emoji": "🛍️"
+      },
+      {
+        "word": "shell",
+        "ipa": "/ʃel/",
+        "vi": "vỏ sò bãi biển",
+        "emoji": "🐚"
+      },
+      {
+        "word": "shoe",
+        "ipa": "/ʃuː/",
+        "vi": "chiếc giày của bé",
+        "emoji": "👞"
+      },
+      {
+        "word": "sheep",
+        "ipa": "/ʃiːp/",
+        "vi": "con cừu lông trắng",
+        "emoji": "🐑"
+      },
+      {
+        "word": "dish",
+        "ipa": "/dɪʃ/",
+        "vi": "cái đĩa đựng đồ ăn",
+        "emoji": "🍽️"
+      },
+      {
+        "word": "brush",
+        "ipa": "/brʌʃ/",
+        "vi": "bàn chải đánh răng",
+        "emoji": "🪥"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "pattern": "ch",
+    "sound": "/tʃ/",
+    "rule": "Tổ hợp chữ 'ch' thường được phát âm thành /tʃ/ (chờ bật hơi)",
+    "tip": "Chu môi dẹt, cong lưỡi lên chạm vòm họng rồi bật hơi dứt khoát.",
+    "words": [
+      {
+        "word": "chin",
+        "ipa": "/tʃɪn/",
+        "vi": "cái cằm của bé",
+        "emoji": "👤"
+      },
+      {
+        "word": "chip",
+        "ipa": "/tʃɪp/",
+        "vi": "khoai tây chiên",
+        "emoji": "🍟"
+      },
+      {
+        "word": "rich",
+        "ipa": "/rɪtʃ/",
+        "vi": "giàu có nhiều tiền",
+        "emoji": "💰"
+      },
+      {
+        "word": "much",
+        "ipa": "/mʌtʃ/",
+        "vi": "nhiều vô cùng",
+        "emoji": "📈"
+      },
+      {
+        "word": "lunch",
+        "ipa": "/lʌntʃ/",
+        "vi": "bữa ăn trưa ngon",
+        "emoji": "🍱"
+      },
+      {
+        "word": "chick",
+        "ipa": "/tʃɪk/",
+        "vi": "con gà con màu vàng",
+        "emoji": "🐥"
+      },
+      {
+        "word": "peach",
+        "ipa": "/piːtʃ/",
+        "vi": "quả đào chín ngọt",
+        "emoji": "🍑"
+      },
+      {
+        "word": "chair",
+        "ipa": "/tʃeər/",
+        "vi": "cái ghế tựa ngồi",
+        "emoji": "🪑"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "pattern": "th_unvoiced",
+    "sound": "/θ/",
+    "rule": "Tổ hợp phụ âm 'th' không rung (unvoiced) phát âm thành /θ/",
+    "tip": "Đặt nhẹ đầu lưỡi giữa hai hàm răng và thổi luồng hơi nhẹ ra ngoài (không rung cổ họng).",
+    "words": [
+      {
+        "word": "thin",
+        "ipa": "/θɪn/",
+        "vi": "gầy gò/mỏng manh",
+        "emoji": "🧍"
+      },
+      {
+        "word": "think",
+        "ipa": "/θɪŋk/",
+        "vi": "suy nghĩ suy tư",
+        "emoji": "💭"
+      },
+      {
+        "word": "thank",
+        "ipa": "/θæŋk/",
+        "vi": "cảm ơn chân thành",
+        "emoji": "🙏"
+      },
+      {
+        "word": "bath",
+        "ipa": "/bɑːθ/",
+        "vi": "bồn tắm em bé",
+        "emoji": "🛁"
+      },
+      {
+        "word": "path",
+        "ipa": "/pɑːθ/",
+        "vi": "lối đi nhỏ xinh",
+        "emoji": "🛣️"
+      },
+      {
+        "word": "tooth",
+        "ipa": "/tuːθ/",
+        "vi": "cái răng trắng tinh",
+        "emoji": "🦷"
+      },
+      {
+        "word": "teeth",
+        "ipa": "/tiːθ/",
+        "vi": "hàm răng cười xinh",
+        "emoji": "🦷"
+      },
+      {
+        "word": "math",
+        "ipa": "/mæθ/",
+        "vi": "môn toán số học",
+        "emoji": "➕"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "pattern": "th_voiced",
+    "sound": "/ð/",
+    "rule": "Tổ hợp phụ âm 'th' rung (voiced) phát âm thành /ð/",
+    "tip": "Đặt nhẹ đầu lưỡi giữa hai hàm răng, thổi luồng hơi và rung mạnh dây thanh quản ở cổ họng.",
+    "words": [
+      {
+        "word": "this",
+        "ipa": "/ðɪs/",
+        "vi": "cái này/đây nè",
+        "emoji": "👉"
+      },
+      {
+        "word": "that",
+        "ipa": "/ðæt/",
+        "vi": "cái kia/đằng xa",
+        "emoji": "👈"
+      },
+      {
+        "word": "these",
+        "ipa": "/ðiːz/",
+        "vi": "những cái này đây",
+        "emoji": "👇"
+      },
+      {
+        "word": "those",
+        "ipa": "/ðoʊz/",
+        "vi": "những cái kia xa",
+        "emoji": "👆"
+      },
+      {
+        "word": "mother",
+        "ipa": "/ˈmʌðər/",
+        "vi": "mẹ hiền yêu dấu",
+        "emoji": "👩"
+      },
+      {
+        "word": "father",
+        "ipa": "/ˈfɑːðər/",
+        "vi": "bố yêu thương bé",
+        "emoji": "👨"
+      },
+      {
+        "word": "brother",
+        "ipa": "/ˈbrʌðər/",
+        "vi": "anh trai/em trai",
+        "emoji": "👦"
+      },
+      {
+        "word": "with",
+        "ipa": "/wɪð/",
+        "vi": "cùng với bạn bè",
+        "emoji": "🧑‍🤝‍🧑"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "pattern": "ph",
+    "sound": "/f/",
+    "rule": "Tổ hợp phụ âm 'ph' luôn được phát âm thành âm /f/ (như âm 'ph' tiếng Việt)",
+    "tip": "Đặt răng cửa trên chạm nhẹ môi dưới và thổi hơi mạnh ra.",
+    "words": [
+      {
+        "word": "phone",
+        "ipa": "/foʊn/",
+        "vi": "điện thoại alo",
+        "emoji": "📱"
+      },
+      {
+        "word": "photo",
+        "ipa": "/ˈfoʊtoʊ/",
+        "vi": "bức ảnh chụp kỷ niệm",
+        "emoji": "📷"
+      },
+      {
+        "word": "dolphin",
+        "ipa": "/ˈdɒlfɪn/",
+        "vi": "con cá heo thông minh",
+        "emoji": "🐬"
+      },
+      {
+        "word": "elephant",
+        "ipa": "/ˈelɪfənt/",
+        "vi": "con voi to bự",
+        "emoji": "🐘"
+      },
+      {
+        "word": "alphabet",
+        "ipa": "/ˈælfəbet/",
+        "vi": "bảng chữ cái tiếng Anh",
+        "emoji": "🔤"
+      },
+      {
+        "word": "nephew",
+        "ipa": "/ˈnefjuː/",
+        "vi": "cháu trai của chú",
+        "emoji": "👦"
+      },
+      {
+        "word": "orphan",
+        "ipa": "/ˈɔːrfən/",
+        "vi": "trẻ mồ côi tội nghiệp",
+        "emoji": "🧒"
+      },
+      {
+        "word": "phase",
+        "ipa": "/feɪz/",
+        "vi": "giai đoạn/bước làm",
+        "emoji": "🗓️"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "pattern": "wh",
+    "sound": "/w/",
+    "rule": "Tổ hợp chữ 'wh' thường phát âm thành /w/ (âm h là âm câm)",
+    "tip": "Chỉ phát âm chữ 'w' bằng cách chu tròn môi mở rộng ra, bỏ qua chữ 'h'.",
+    "words": [
+      {
+        "word": "white",
+        "ipa": "/waɪt/",
+        "vi": "màu trắng sữa",
+        "emoji": "⚪"
+      },
+      {
+        "word": "whale",
+        "ipa": "/weɪl/",
+        "vi": "con cá voi khổng lồ",
+        "emoji": "🐋"
+      },
+      {
+        "word": "wheel",
+        "ipa": "/wiːl/",
+        "vi": "bánh xe tròn quay",
+        "emoji": "🛞"
+      },
+      {
+        "word": "whip",
+        "ipa": "/wɪp/",
+        "vi": "cây roi da nhỏ",
+        "emoji": "🪢"
+      },
+      {
+        "word": "wheat",
+        "ipa": "/wiːt/",
+        "vi": "cây lúa mì vàng",
+        "emoji": "🌾"
+      },
+      {
+        "word": "whisper",
+        "ipa": "/ˈwɪspər/",
+        "vi": "thì thầm nhỏ nhẹ",
+        "emoji": "🤫"
+      },
+      {
+        "word": "whistle",
+        "ipa": "/ˈwɪsl/",
+        "vi": "chiếc còi thổi vang",
+        "emoji": " whistle"
+      },
+      {
+        "word": "what",
+        "ipa": "/wɒt/",
+        "vi": "cái gì cơ?",
+        "emoji": "❓"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "pattern": "ck",
+    "sound": "/k/",
+    "rule": "Đuôi chữ 'ck' ở cuối từ luôn được phát âm là /k/ (bật hơi k)",
+    "tip": "Đọc cộc dứt khoát bật hơi mạnh từ cổ họng ở cuối từ.",
+    "words": [
+      {
+        "word": "duck",
+        "ipa": "/dʌk/",
+        "vi": "con vịt bơi lội",
+        "emoji": "🦆"
+      },
+      {
+        "word": "sock",
+        "ipa": "/sɒk/",
+        "vi": "chiếc tất ấm áp",
+        "emoji": "🧦"
+      },
+      {
+        "word": "rock",
+        "ipa": "/rɒk/",
+        "vi": "hòn đá tảng vững",
+        "emoji": "🪨"
+      },
+      {
+        "word": "lock",
+        "ipa": "/lɒk/",
+        "vi": "ổ khóa dán kín",
+        "emoji": "🔒"
+      },
+      {
+        "word": "black",
+        "ipa": "/blæk/",
+        "vi": "màu đen huyền bí",
+        "emoji": "⚫"
+      },
+      {
+        "word": "neck",
+        "ipa": "/nek/",
+        "vi": "cái cổ của bé",
+        "emoji": "👤"
+      },
+      {
+        "word": "kick",
+        "ipa": "/kɪk/",
+        "vi": "đá bóng thật mạnh",
+        "emoji": "⚽"
+      },
+      {
+        "word": "pack",
+        "ipa": "/pæk/",
+        "vi": "đóng gói đồ đạc",
+        "emoji": "📦"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "pattern": "ng_end",
+    "sound": "/ŋ/",
+    "rule": "Chữ 'ng' đứng ở cuối từ phát âm là /ŋ/ (giống âm ng của tiếng Việt)",
+    "tip": "Đẩy luồng hơi đi lên thoát ra bằng đường mũi và kéo nhẹ vần.",
+    "words": [
+      {
+        "word": "ring",
+        "ipa": "/rɪŋ/",
+        "vi": "chiếc nhẫn lấp lánh",
+        "emoji": "💍"
+      },
+      {
+        "word": "king",
+        "ipa": "/kɪŋ/",
+        "vi": "vua quyền lực",
+        "emoji": "👑"
+      },
+      {
+        "word": "sing",
+        "ipa": "/sɪŋ/",
+        "vi": "ca hát líu lo",
+        "emoji": "🎤"
+      },
+      {
+        "word": "song",
+        "ipa": "/sɒŋ/",
+        "vi": "bài hát vui vẻ",
+        "emoji": "🎵"
+      },
+      {
+        "word": "wing",
+        "ipa": "/wɪŋ/",
+        "vi": "đôi cánh thiên thần",
+        "emoji": "🪶"
+      },
+      {
+        "word": "long",
+        "ipa": "/lɒŋ/",
+        "vi": "dài loằng ngoằng",
+        "emoji": "📏"
+      },
+      {
+        "word": "bang",
+        "ipa": "/bæŋ/",
+        "vi": "tiếng nổ đoàng đoàng",
+        "emoji": "💥"
+      },
+      {
+        "word": "hang",
+        "ipa": "/hæŋ/",
+        "vi": "treo móc quần áo",
+        "emoji": "🧗"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "pattern": "nk",
+    "sound": "/ŋk/",
+    "rule": "Tổ hợp phụ âm 'nk' ở cuối từ phát âm thành âm mũi /ŋk/",
+    "tip": "Đọc giống âm 'ng' bằng mũi rồi nhanh chóng bật hơi gió 'k' cộc ở cuối.",
+    "words": [
+      {
+        "word": "pink",
+        "ipa": "/pɪŋk/",
+        "vi": "màu hồng đào xinh",
+        "emoji": "🩷"
+      },
+      {
+        "word": "bank",
+        "ipa": "/bæŋk/",
+        "vi": "ngân hàng gửi tiền",
+        "emoji": "🏦"
+      },
+      {
+        "word": "sink",
+        "ipa": "/sɪŋk/",
+        "vi": "bồn rửa mặt tay",
+        "emoji": "🚰"
+      },
+      {
+        "word": "tank",
+        "ipa": "/tæŋk/",
+        "vi": "xe tăng chiến đấu",
+        "emoji": "🚜"
+      },
+      {
+        "word": "ink",
+        "ipa": "/ɪŋk/",
+        "vi": "lọ mực viết chữ",
+        "emoji": "✒️"
+      },
+      {
+        "word": "wink",
+        "ipa": "/wɪŋk/",
+        "vi": "nháy mắt tinh nghịch",
+        "emoji": "😉"
+      },
+      {
+        "word": "drink",
+        "ipa": "/drɪŋk/",
+        "vi": "uống nước giải khát",
+        "emoji": "🥤"
+      },
+      {
+        "word": "junk",
+        "ipa": "/dʒʌŋk/",
+        "vi": "đồ rác thải bỏ đi",
+        "emoji": "🗑️"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "pattern": "kn",
+    "sound": "/n/",
+    "rule": "Chữ 'k' đứng trước chữ 'n' ở đầu từ luôn là âm câm",
+    "tip": "Hoàn toàn bỏ qua chữ 'k', phát âm từ chữ 'n' trở đi.",
+    "words": [
+      {
+        "word": "knee",
+        "ipa": "/niː/",
+        "vi": "cái đầu gối chân",
+        "emoji": "🦵"
+      },
+      {
+        "word": "knife",
+        "ipa": "/naɪf/",
+        "vi": "con dao gọt hoa quả",
+        "emoji": "🔪"
+      },
+      {
+        "word": "knot",
+        "ipa": "/nɒt/",
+        "vi": "nút thắt dây thừng",
+        "emoji": "🪢"
+      },
+      {
+        "word": "knit",
+        "ipa": "/nɪt/",
+        "vi": "đan len ấm áp",
+        "emoji": "🧶"
+      },
+      {
+        "word": "knob",
+        "ipa": "/nɒb/",
+        "vi": "núm vặn cửa tròn",
+        "emoji": "🚪"
+      },
+      {
+        "word": "knock",
+        "ipa": "/nɒk/",
+        "vi": "gõ cửa cốc cốc",
+        "emoji": "🚪"
+      },
+      {
+        "word": "knight",
+        "ipa": "/naɪt/",
+        "vi": "hiệp sĩ dũng cảm",
+        "emoji": "🛡️"
+      },
+      {
+        "word": "knew",
+        "ipa": "/nuː/",
+        "vi": "đã hiểu/đã biết",
+        "emoji": "🧠"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "pattern": "wr",
+    "sound": "/r/",
+    "rule": "Chữ 'w' đứng trước chữ 'r' ở đầu từ luôn là âm câm",
+    "tip": "Bỏ qua chữ 'w', chỉ phát âm bắt đầu bằng âm 'r' của từ.",
+    "words": [
+      {
+        "word": "write",
+        "ipa": "/raɪt/",
+        "vi": "viết chữ tập viết",
+        "emoji": "✍️"
+      },
+      {
+        "word": "wrong",
+        "ipa": "/rɒŋ/",
+        "vi": "sai rồi/nhầm rồi",
+        "emoji": "❌"
+      },
+      {
+        "word": "wrist",
+        "ipa": "/rɪst/",
+        "vi": "cổ tay đeo đồng hồ",
+        "emoji": "⌚"
+      },
+      {
+        "word": "wrap",
+        "ipa": "/ræp/",
+        "vi": "gói bọc quà xinh",
+        "emoji": "🎁"
+      },
+      {
+        "word": "wreck",
+        "ipa": "/rek/",
+        "vi": "đống đổ nát xe hỏng",
+        "emoji": "💥"
+      },
+      {
+        "word": "wreath",
+        "ipa": "/riːθ/",
+        "vi": "vòng hoa Giáng Sinh",
+        "emoji": "🎄"
+      },
+      {
+        "word": "wrinkle",
+        "ipa": "/ˈrɪŋkl/",
+        "vi": "nếp nhăn da già",
+        "emoji": "👵"
+      },
+      {
+        "word": "writer",
+        "ipa": "/ˈraɪtər/",
+        "vi": "nhà văn viết sách",
+        "emoji": "✍️"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "pattern": "mb",
+    "sound": "/m/",
+    "rule": "Chữ 'b' đứng sau chữ 'm' ở cuối từ luôn là âm câm",
+    "tip": "Không đọc chữ 'b' ở cuối từ, chỉ phát âm đến âm 'm' rồi dừng hơi.",
+    "words": [
+      {
+        "word": "comb",
+        "ipa": "/koʊm/",
+        "vi": "cái lược chải đầu",
+        "emoji": "🪮"
+      },
+      {
+        "word": "climb",
+        "ipa": "/klaɪm/",
+        "vi": "leo núi leo trèo",
+        "emoji": "🧗"
+      },
+      {
+        "word": "lamb",
+        "ipa": "/læm/",
+        "vi": "con cừu non bé bỏng",
+        "emoji": "🐑"
+      },
+      {
+        "word": "thumb",
+        "ipa": "/θʌm/",
+        "vi": "ngón tay cái số một",
+        "emoji": "👍"
+      },
+      {
+        "word": "bomb",
+        "ipa": "/bɒm/",
+        "vi": "quả bom tròn nổ",
+        "emoji": "💣"
+      },
+      {
+        "word": "dumb",
+        "ipa": "/dʌm/",
+        "vi": "ngốc nghếch dại khờ",
+        "emoji": "🤪"
+      },
+      {
+        "word": "crumb",
+        "ipa": "/krʌm/",
+        "vi": "vụn bánh mì rơi",
+        "emoji": "🍞"
+      },
+      {
+        "word": "numb",
+        "ipa": "/nʌm/",
+        "vi": "tê cóng tay chân",
+        "emoji": "🥶"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "pattern": "oy_oi",
+    "sound": "/ɔɪ/",
+    "rule": "Tổ hợp vần 'oi' và 'oy' luôn phát âm thành nguyên âm đôi /ɔɪ/",
+    "tip": "Đọc vần 'oi' giống tiếng Việt nhưng tròn môi dẹt miệng tròn về âm 'i' kéo dài.",
+    "words": [
+      {
+        "word": "toy",
+        "ipa": "/tɔɪ/",
+        "vi": "đồ chơi của bé",
+        "emoji": "🧸"
+      },
+      {
+        "word": "boy",
+        "ipa": "/bɔɪ/",
+        "vi": "cậu bé con trai",
+        "emoji": "👦"
+      },
+      {
+        "word": "joy",
+        "ipa": "/dʒɔɪ/",
+        "vi": "niềm vui mừng rỡ",
+        "emoji": "🎉"
+      },
+      {
+        "word": "coin",
+        "ipa": "/kɔɪn/",
+        "vi": "đồng tiền xu vàng",
+        "emoji": "🪙"
+      },
+      {
+        "word": "oil",
+        "ipa": "/ɔɪl/",
+        "vi": "dầu ăn nhà bếp",
+        "emoji": "🛢️"
+      },
+      {
+        "word": "soil",
+        "ipa": "/sɔɪl/",
+        "vi": "đất trồng cây cối",
+        "emoji": "🌱"
+      },
+      {
+        "word": "join",
+        "ipa": "/dʒɔɪn/",
+        "vi": "tham gia cùng nhóm",
+        "emoji": "🤝"
+      },
+      {
+        "word": "point",
+        "ipa": "/pɔɪnt/",
+        "vi": "chỉ tay trỏ ngón",
+        "emoji": "👉"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "pattern": "oo_long",
+    "sound": "/uː/",
+    "rule": "Tổ hợp vần 'oo' phần lớn được phát âm kéo dài thành âm /uː/",
+    "tip": "Chu tròn môi thật nhỏ nhô nhẹ ra trước giống như đang huýt sáo kéo dài.",
+    "words": [
+      {
+        "word": "moon",
+        "ipa": "/muːn/",
+        "vi": "ông trăng tròn sáng",
+        "emoji": "🌕"
+      },
+      {
+        "word": "spoon",
+        "ipa": "/spuːn/",
+        "vi": "chiếc thìa xúc cơm",
+        "emoji": "🥄"
+      },
+      {
+        "word": "food",
+        "ipa": "/fuːd/",
+        "vi": "thức ăn bổ dưỡng",
+        "emoji": "🍔"
+      },
+      {
+        "word": "cool",
+        "ipa": "/kuːl/",
+        "vi": "mát mẻ dễ chịu/ngầu",
+        "emoji": "😎"
+      },
+      {
+        "word": "pool",
+        "ipa": "/puːl/",
+        "vi": "bể bơi mát lịm",
+        "emoji": "🏊"
+      },
+      {
+        "word": "zoo",
+        "ipa": "/zuː/",
+        "vi": "vườn bách thú chơi",
+        "emoji": "🦁"
+      },
+      {
+        "word": "boot",
+        "ipa": "/buːt/",
+        "vi": "chiếc ủng đi mưa",
+        "emoji": "👢"
+      },
+      {
+        "word": "roof",
+        "ipa": "/ruːf/",
+        "vi": "mái nhà ngói đỏ",
+        "emoji": "🏠"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "pattern": "oo_short",
+    "sound": "/ʊ/",
+    "rule": "Tổ hợp vần 'oo' đứng trước chữ 'k' phát âm ngắn gọn thành /ʊ/",
+    "tip": "Đọc dứt khoát hơi ngắn giống âm 'ư' lai 'u' nhẹ trong tiếng Việt.",
+    "words": [
+      {
+        "word": "book",
+        "ipa": "/bʊk/",
+        "vi": "quyển sách tranh kể chuyện",
+        "emoji": "📖"
+      },
+      {
+        "word": "look",
+        "ipa": "/lʊk/",
+        "vi": "nhìn xem kìa mắt dòm",
+        "emoji": "👁️"
+      },
+      {
+        "word": "foot",
+        "ipa": "/fʊt/",
+        "vi": "bàn chân bước đi",
+        "emoji": "👣"
+      },
+      {
+        "word": "good",
+        "ipa": "/gʊd/",
+        "vi": "tốt lắm giỏi lắm",
+        "emoji": "👍"
+      },
+      {
+        "word": "cook",
+        "ipa": "/kʊk/",
+        "vi": "nấu nướng đồ ăn ngon",
+        "emoji": "🍳"
+      },
+      {
+        "word": "wood",
+        "ipa": "/wʊd/",
+        "vi": "khúc gỗ cây sồi",
+        "emoji": "🪵"
+      },
+      {
+        "word": "wool",
+        "ipa": "/wʊl/",
+        "vi": "cuộn len ấm dệt áo",
+        "emoji": "🧶"
+      },
+      {
+        "word": "shook",
+        "ipa": "/ʃʊk/",
+        "vi": "đã lắc lư đầu",
+        "emoji": "🫨"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "pattern": "ay",
+    "sound": "/eɪ/",
+    "rule": "Tổ hợp vần 'ay' ở cuối từ một âm tiết luôn phát âm thành /eɪ/",
+    "tip": "Đọc giống âm 'ây' kéo dài hơi khóe miệng mở cười tươi.",
+    "words": [
+      {
+        "word": "play",
+        "ipa": "/pleɪ/",
+        "vi": "vui chơi cùng bạn",
+        "emoji": "⚽"
+      },
+      {
+        "word": "day",
+        "ipa": "/deɪ/",
+        "vi": "ngày sáng tươi nắng",
+        "emoji": "☀️"
+      },
+      {
+        "word": "say",
+        "ipa": "/seɪ/",
+        "vi": "nói chuyện giãi bày",
+        "emoji": "🗣️"
+      },
+      {
+        "word": "may",
+        "ipa": "/meɪ/",
+        "vi": "tháng Năm rực rỡ",
+        "emoji": "📅"
+      },
+      {
+        "word": "way",
+        "ipa": "/weɪ/",
+        "vi": "con đường đi lối",
+        "emoji": "🛣️"
+      },
+      {
+        "word": "clay",
+        "ipa": "/kleɪ/",
+        "vi": "đất sét tạo nặn",
+        "emoji": "🧱"
+      },
+      {
+        "word": "grey",
+        "ipa": "/greɪ/",
+        "vi": "màu xám tro",
+        "emoji": "🩶"
+      },
+      {
+        "word": "tray",
+        "ipa": "/treɪ/",
+        "vi": "cái khay đựng chén",
+        "emoji": "📥"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "pattern": "aw",
+    "sound": "/ɔː/",
+    "rule": "Tổ hợp chữ cái 'aw' luôn phát âm thành âm tròn môi kéo dài /ɔː/",
+    "tip": "Há to cằm hình bầu dục dọc, chu nhẹ môi kéo dài hơi giống oooo.",
+    "words": [
+      {
+        "word": "saw",
+        "ipa": "/sɔː/",
+        "vi": "chiếc cưa gỗ bén",
+        "emoji": "🪚"
+      },
+      {
+        "word": "law",
+        "ipa": "/lɔː/",
+        "vi": "luật pháp nghiêm minh",
+        "emoji": "📜"
+      },
+      {
+        "word": "raw",
+        "ipa": "/rɔː/",
+        "vi": "thức ăn sống chưa chín",
+        "emoji": "🥩"
+      },
+      {
+        "word": "jaw",
+        "ipa": "/dʒɔː/",
+        "vi": "khớp xương hàm quai",
+        "emoji": "💀"
+      },
+      {
+        "word": "paw",
+        "ipa": "/pɔː/",
+        "vi": "bàn chân thú cưng",
+        "emoji": "🐾"
+      },
+      {
+        "word": "draw",
+        "ipa": "/drɔː/",
+        "vi": "vẽ tranh nghệ thuật",
+        "emoji": "🎨"
+      },
+      {
+        "word": "straw",
+        "ipa": "/strɔː/",
+        "vi": "ống hút uống nước",
+        "emoji": "🥤"
+      },
+      {
+        "word": "claw",
+        "ipa": "/klɔː/",
+        "vi": "móng vuốt sắc nhọn",
+        "emoji": "🦅"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "pattern": "ow",
+    "sound": "/aʊ/",
+    "rule": "Tổ hợp chữ cái 'ow' ở cuối từ thường phát âm thành âm /aʊ/ (giống ao)",
+    "tip": "Đọc hạ cằm mở to miệng rồi khép dần tròn môi thành u nhanh mượt.",
+    "words": [
+      {
+        "word": "cow",
+        "ipa": "/kaʊ/",
+        "vi": "con bò sữa béo",
+        "emoji": "🐄"
+      },
+      {
+        "word": "how",
+        "ipa": "/haʊ/",
+        "vi": "làm thế nào nhỉ?",
+        "emoji": "❓"
+      },
+      {
+        "word": "now",
+        "ipa": "/naʊ/",
+        "vi": "ngay bây giờ lập tức",
+        "emoji": "⏳"
+      },
+      {
+        "word": "town",
+        "ipa": "/taʊn/",
+        "vi": "thị trấn nhỏ xinh",
+        "emoji": "🏡"
+      },
+      {
+        "word": "down",
+        "ipa": "/daʊn/",
+        "vi": "đi xuống cầu trượt",
+        "emoji": "👇"
+      },
+      {
+        "word": "brown",
+        "ipa": "/braʊn/",
+        "vi": "màu nâu hạt dẻ",
+        "emoji": "🟫"
+      },
+      {
+        "word": "owl",
+        "ipa": "/aʊl/",
+        "vi": "chim cú mèo đêm",
+        "emoji": "🦉"
+      },
+      {
+        "word": "crown",
+        "ipa": "/kraʊn/",
+        "vi": "vương vương miện lấp",
+        "emoji": "👑"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "pattern": "ed_t",
+    "sound": "/t/",
+    "rule": "Đuôi '-ed' đứng sau phụ âm vô thanh (/s, p, k, f, ʃ, tʃ/) phát âm thành âm /t/",
+    "tip": "Chỉ bật nhẹ hơi gió âm t ở cuối răng bật thật khẽ, không tạo âm rõ.",
+    "words": [
+      {
+        "word": "walked",
+        "ipa": "/wɔːkt/",
+        "vi": "đã đi bộ rèn luyện",
+        "emoji": "🚶"
+      },
+      {
+        "word": "jumped",
+        "ipa": "/dʒʌmpt/",
+        "vi": "đã nhảy cao lên",
+        "emoji": "🦘"
+      },
+      {
+        "word": "cooked",
+        "ipa": "/kʊkt/",
+        "vi": "đã nấu ăn xong xuôi",
+        "emoji": "🍳"
+      },
+      {
+        "word": "washed",
+        "ipa": "/wɒʃt/",
+        "vi": "đã rửa tay sạch sẽ",
+        "emoji": "🧼"
+      },
+      {
+        "word": "brushed",
+        "ipa": "/brʌʃt/",
+        "vi": "đã chải răng sạch",
+        "emoji": "🪥"
+      },
+      {
+        "word": "liked",
+        "ipa": "/laɪkt/",
+        "vi": "đã thích lắm nha",
+        "emoji": "👍"
+      },
+      {
+        "word": "stopped",
+        "ipa": "/stɒpt/",
+        "vi": "đã dừng xe đứng lại",
+        "emoji": "🛑"
+      },
+      {
+        "word": "laughed",
+        "ipa": "/læft/",
+        "vi": "đã cười toe vui tươi",
+        "emoji": "😀"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "pattern": "ed_id",
+    "sound": "/ɪd/",
+    "rule": "Đuôi '-ed' đứng sau phụ âm t hoặc d phát âm rõ thành âm tiết nhẹ /ɪd/",
+    "tip": "Đọc thêm một âm nhẹ nhàng là 'ịt' nhẹ dứt khoát ở cuối từ.",
+    "words": [
+      {
+        "word": "wanted",
+        "ipa": "/ˈwɒntɪd/",
+        "vi": "đã mong muốn mong cầu",
+        "emoji": "⭐"
+      },
+      {
+        "word": "needed",
+        "ipa": "/ˈniːdɪd/",
+        "vi": "đã rất cần gấp đồ",
+        "emoji": "🆘"
+      },
+      {
+        "word": "painted",
+        "ipa": "/ˈpeɪntɪd/",
+        "vi": "đã vẽ tranh màu",
+        "emoji": "🎨"
+      },
+      {
+        "word": "shouted",
+        "ipa": "/ˈʃaʊtɪd/",
+        "vi": "đã hét to tiếng vang",
+        "emoji": "🗣️"
+      },
+      {
+        "word": "waited",
+        "ipa": "/ˈweɪtɪd/",
+        "vi": "đã kiên nhẫn đợi chờ",
+        "emoji": "⏳"
+      },
+      {
+        "word": "started",
+        "ipa": "/ˈstɑːrtɪd/",
+        "vi": "đã bắt đầu xuất phát",
+        "emoji": "🏁"
+      },
+      {
+        "word": "ended",
+        "ipa": "/ˈendɪd/",
+        "vi": "đã kết thúc hoàn thành",
+        "emoji": "🏁"
+      },
+      {
+        "word": "sorted",
+        "ipa": "/ˈsɔːrtɪd/",
+        "vi": "đã sắp xếp phân loại",
+        "emoji": "🗂️"
       }
     ]
   }
