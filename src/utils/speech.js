@@ -90,7 +90,7 @@ export const isSpeechSupported = () => !!SpeechRecognitionAPI;
 /**
  * Start speech recognition session.
  * @param {Function} onInterim - called with interim transcript string
- * @param {Function} onFinal   - called with final transcript string
+ * @param {Function} onFinal   - called with string[] of alternatives (Strategy B)
  * @param {Function} onError   - called on error
  * @param {number}   timeout   - ms before auto-stop
  * @returns {Function} stop()  - function to manually stop
@@ -143,6 +143,7 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
       finish([]);
     } else {
       ended = true;
+      recognition.abort();   // dừng mic sau lỗi network/permission
       onError?.(e.error);
     }
   };
