@@ -102,32 +102,38 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   }
 
   const recognition = new SpeechRecognitionAPI();
-  recognition.lang = 'en-US';
-  recognition.continuous = false;
-  recognition.interimResults = true;
+  recognition.lang            = 'en-US';
+  recognition.continuous      = false;
+  recognition.interimResults  = true;
   recognition.maxAlternatives = 3;
 
-  let finalResult = '';
-  let autoTimer = null;
-  let ended = false;
+  let finalResult     = '';
+  let autoTimer       = null;
+  let ended           = false;
+  let noSpeechRetries = 0;   // retry 1 lần khi no-speech
+  let restarting      = false;
 
   const finish = (transcript) => {
     if (ended) return;
     ended = true;
     clearTimeout(autoTimer);
     recognition.abort();
-    onFinal?.(transcript || finalResult);
+    onFinal?.(transcript);
   };
 
   recognition.onresult = (e) => {
     let interim = '';
     for (let i = e.resultIndex; i < e.results.length; i++) {
-      const t = e.results[i][0].transcript;
       if (e.results[i].isFinal) {
-        finalResult = t;
-        finish(t);
+        // Thu thập TẤT CẢ alternatives → gửi array lên Speaking.jsx
+        const alts = [];
+        for (let j = 0; j < e.results[i].length; j++) {
+          alts.push(e.results[i][j].transcript);
+        }
+        finalResult = alts[0];
+        finish(alts);   // array thay vì string
       } else {
-        interim += t;
+        interim += e.results[i][0].transcript;
       }
     }
     if (interim) onInterim?.(interim);
@@ -136,7 +142,14 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   recognition.onerror = (e) => {
     if (ended) return;
     if (e.error === 'no-speech') {
-      finish('');
+      if (noSpeechRetries < 1) {
+        // Lần 1: thử lại thay vì báo sai ngay
+        noSpeechRetries++;
+        restarting = true; // onend sẽ restart
+      } else {
+        // Lần 2: chấp nhận thất bại
+        finish([]);
+      }
     } else {
       ended = true;
       onError?.(e.error);
@@ -144,13 +157,15 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   };
 
   recognition.onend = () => {
-    if (!ended) finish(finalResult);
+    if (restarting) {
+      restarting = false;
+      try { recognition.start(); } catch (_) { finish([]); }
+      return;
+    }
+    if (!ended) finish(finalResult ? [finalResult] : []);
   };
 
   recognition.start();
-
-  // Auto-stop after timeout
-  autoTimer = setTimeout(() => finish(finalResult), timeout);
-
-  return () => finish(finalResult); // manual stop
+  autoTimer = setTimeout(() => finish(finalResult ? [finalResult] : []), timeout);
+  return () => finish(finalResult ? [finalResult] : []);
 };
