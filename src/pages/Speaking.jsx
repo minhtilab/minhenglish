@@ -99,11 +99,22 @@ export default function Speaking() {
   }, [isLastTurn, currentTurn]);
 
   // ── Recognition result handler ───────────────────────────────
-  const handleFinal = useCallback((transcript) => {
+  const handleFinal = useCallback((transcripts) => {
     clearTimers();
     if (!currentTurn) return;
 
-    const results    = compareWords(transcript, currentTurn.child.text, currentTurn.child.required);
+    // Strategy B: từng required word → đúng nếu xuất hiện trong BẤT KỲ alternative nào
+    const candidates = Array.isArray(transcripts) ? transcripts : [transcripts ?? ''];
+    const baseResults = compareWords(candidates[0] || '', currentTurn.child.text, currentTurn.child.required);
+    const results = baseResults.map((wordResult, idx) => {
+      if (wordResult.correct || wordResult.placeholder || wordResult.optional) return wordResult;
+      // Kiểm tra alt 1, 2... có từ này không
+      for (let i = 1; i < candidates.length; i++) {
+        const altResults = compareWords(candidates[i], currentTurn.child.text, currentTurn.child.required);
+        if (altResults[idx]?.correct) return { ...wordResult, correct: true };
+      }
+      return wordResult;
+    });
     const allCorrect = results.every(r => r.correct);
 
     setWordResults(results);

@@ -105,29 +105,33 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   recognition.lang            = 'en-US';
   recognition.continuous      = false;
   recognition.interimResults  = true;
-  recognition.maxAlternatives = 1;
+  recognition.maxAlternatives = 3;
 
   let finalResult = '';
   let autoTimer   = null;
   let ended       = false;
 
-  const finish = (transcript) => {
+  const finish = (result) => {
     if (ended) return;
     ended = true;
     clearTimeout(autoTimer);
     recognition.abort();
-    onFinal?.(transcript || finalResult);
+    onFinal?.(result);
   };
 
   recognition.onresult = (e) => {
     let interim = '';
     for (let i = e.resultIndex; i < e.results.length; i++) {
-      const t = e.results[i][0].transcript;
       if (e.results[i].isFinal) {
-        finalResult = t;
-        finish(t);
+        // Strategy B: thu thập tất cả alternatives
+        const alts = [];
+        for (let j = 0; j < e.results[i].length; j++) {
+          alts.push(e.results[i][j].transcript);
+        }
+        finalResult = alts[0];
+        finish(alts);          // gửi array lên handleFinal
       } else {
-        interim += t;
+        interim += e.results[i][0].transcript;
       }
     }
     if (interim) onInterim?.(interim);
@@ -136,7 +140,7 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   recognition.onerror = (e) => {
     if (ended) return;
     if (e.error === 'no-speech') {
-      finish('');
+      finish([]);
     } else {
       ended = true;
       onError?.(e.error);
@@ -144,10 +148,10 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   };
 
   recognition.onend = () => {
-    if (!ended) finish(finalResult);
+    if (!ended) finish(finalResult ? [finalResult] : []);
   };
 
   recognition.start();
-  autoTimer = setTimeout(() => finish(finalResult), timeout);
-  return () => finish(finalResult);
+  autoTimer = setTimeout(() => finish(finalResult ? [finalResult] : []), timeout);
+  return () => finish(finalResult ? [finalResult] : []);
 };
