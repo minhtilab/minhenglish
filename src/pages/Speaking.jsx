@@ -99,21 +99,11 @@ export default function Speaking() {
   }, [isLastTurn, currentTurn]);
 
   // ── Recognition result handler ───────────────────────────────
-  const handleFinal = useCallback((transcripts) => {
+  const handleFinal = useCallback((transcript) => {
     clearTimers();
     if (!currentTurn) return;
 
-    // transcripts là array từ maxAlternatives — chọn cái khớp nhiều nhất
-    const candidates = Array.isArray(transcripts) ? transcripts : [transcripts ?? ''];
-
-    let bestResults = null;
-    let bestScore   = -1;
-    for (const t of candidates) {
-      const r = compareWords(t, currentTurn.child.text, currentTurn.child.required);
-      const score = r.filter(w => w.correct && !w.placeholder && !w.optional).length;
-      if (score > bestScore) { bestScore = score; bestResults = r; }
-    }
-    const results    = bestResults ?? compareWords('', currentTurn.child.text, currentTurn.child.required);
+    const results    = compareWords(transcript, currentTurn.child.text, currentTurn.child.required);
     const allCorrect = results.every(r => r.correct);
 
     setWordResults(results);

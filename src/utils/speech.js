@@ -105,35 +105,29 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   recognition.lang            = 'en-US';
   recognition.continuous      = false;
   recognition.interimResults  = true;
-  recognition.maxAlternatives = 3;
+  recognition.maxAlternatives = 1;
 
-  let finalResult     = '';
-  let autoTimer       = null;
-  let ended           = false;
-  let noSpeechRetries = 0;   // retry 1 lần khi no-speech
-  let restarting      = false;
+  let finalResult = '';
+  let autoTimer   = null;
+  let ended       = false;
 
   const finish = (transcript) => {
     if (ended) return;
     ended = true;
     clearTimeout(autoTimer);
     recognition.abort();
-    onFinal?.(transcript);
+    onFinal?.(transcript || finalResult);
   };
 
   recognition.onresult = (e) => {
     let interim = '';
     for (let i = e.resultIndex; i < e.results.length; i++) {
+      const t = e.results[i][0].transcript;
       if (e.results[i].isFinal) {
-        // Thu thập TẤT CẢ alternatives → gửi array lên Speaking.jsx
-        const alts = [];
-        for (let j = 0; j < e.results[i].length; j++) {
-          alts.push(e.results[i][j].transcript);
-        }
-        finalResult = alts[0];
-        finish(alts);   // array thay vì string
+        finalResult = t;
+        finish(t);
       } else {
-        interim += e.results[i][0].transcript;
+        interim += t;
       }
     }
     if (interim) onInterim?.(interim);
@@ -142,14 +136,7 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   recognition.onerror = (e) => {
     if (ended) return;
     if (e.error === 'no-speech') {
-      if (noSpeechRetries < 1) {
-        // Lần 1: thử lại thay vì báo sai ngay
-        noSpeechRetries++;
-        restarting = true; // onend sẽ restart
-      } else {
-        // Lần 2: chấp nhận thất bại
-        finish([]);
-      }
+      finish('');
     } else {
       ended = true;
       onError?.(e.error);
@@ -157,15 +144,10 @@ export const startRecognition = (onInterim, onFinal, onError, timeout = 7000) =>
   };
 
   recognition.onend = () => {
-    if (restarting) {
-      restarting = false;
-      try { recognition.start(); } catch (_) { finish([]); }
-      return;
-    }
-    if (!ended) finish(finalResult ? [finalResult] : []);
+    if (!ended) finish(finalResult);
   };
 
   recognition.start();
-  autoTimer = setTimeout(() => finish(finalResult ? [finalResult] : []), timeout);
-  return () => finish(finalResult ? [finalResult] : []);
+  autoTimer = setTimeout(() => finish(finalResult), timeout);
+  return () => finish(finalResult);
 };
