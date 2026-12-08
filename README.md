@@ -5,7 +5,7 @@
 
   *Hành trang vững chắc giúp bé tự tin làm chủ Tiếng Anh — Miễn phí, Thú vị, và Trực quan!*
 
-  [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fsonbitcoin107-lang%2Fminhenglish)
+  [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fminhtilab%2Fminhenglish)
 
   **🌐 Trải nghiệm ngay:** [https://minhenglish.vercel.app](https://minhenglish.vercel.app)
 </div>
@@ -55,7 +55,7 @@
 
 ```bash
 # 1. Tải mã nguồn
-git clone https://github.com/sonbitcoin107-lang/minhenglish.git
+git clone https://github.com/minhtilab/minhenglish.git
 cd minhenglish
 
 # 2. Cài đặt thư viện
